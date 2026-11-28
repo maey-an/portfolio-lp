@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" [
+	<!ENTITY ns_flows "http://ns.adobe.com/Flows/1.0/">
+]>
+<svg version="1.1"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+	 x="0px" y="0px" width="37px" height="37px" viewBox="0 0 37 37" overflow="visible" enable-background="new 0 0 37 37"
+	 xml:space="preserve">
+<defs>
+</defs>
+<path fill="#FFFFFF" d="M26.254,0H10.589C4.739,0,0,4.741,0,10.59v16.291c0,5.848,4.739,10.588,10.589,10.588h15.665
+	c5.849,0,10.59-4.74,10.59-10.588V10.59C36.844,4.741,32.103,0,26.254,0z M3.759,10.59c0-3.766,3.064-6.829,6.83-6.829h15.665
+	c3.766,0,6.828,3.063,6.828,6.829v16.291c0,3.766-3.062,6.83-6.828,6.83H10.589c-3.766,0-6.83-3.064-6.83-6.83V10.59z"/>
+<path fill="#FFFFFF" d="M18.421,28.384c5.321,0,9.65-4.327,9.65-9.647s-4.329-9.65-9.65-9.65s-9.649,4.33-9.649,9.65
+	S13.1,28.384,18.421,28.384z M18.421,12.095c3.661,0,6.642,2.978,6.642,6.642c0,3.661-2.98,6.642-6.642,6.642
+	c-3.663,0-6.642-2.98-6.642-6.642C11.779,15.072,14.758,12.095,18.421,12.095z"/>
+<path fill="#FFFFFF" d="M28.351,6.643c1.195,0,2.164,0.967,2.164,2.162c0,1.193-0.969,2.161-2.164,2.161
+	c-1.191,0-2.16-0.968-2.16-2.161C26.19,7.609,27.159,6.643,28.351,6.643z"/>
+</svg>
