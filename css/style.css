@@ -16,6 +16,12 @@ img{
 
 .top{
 	position:relative;
+  width: 100%;
+}
+
+.top img {
+  width: 100%;
+  display: block;
 }
 
 .logo{
