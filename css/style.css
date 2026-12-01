@@ -202,6 +202,6 @@ span{
 
 @media screen and (min-width:921px) {
 	.sp{
-		display: none;
+		display: none!important;
 	}
 }
